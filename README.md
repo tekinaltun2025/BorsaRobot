@@ -206,3 +206,10 @@ docs/ARCHITECTURE.md     # Mimari tasarım dokümanı (ADR'ler, sözleşme anali
 DEPLOYMENT.md            # Üretim kurulumu: VPS+PM2 ve cPanel Passenger yolları, yedekleme, sorun giderme
 ecosystem.config.js      # PM2 süreç tanımı (7/24 autorestart + bellek sınırı)
 ```
+
+## ⭐ Projeyi destekle
+
+Bu proje işinize yaradıysa, verdiğiniz **yıldız** başkalarının da onu bulmasını sağlar. Tek tık sürer ve bu projeyi sürdürmeye değip değmediğine dair aldığım en net sinyal budur.
+
+[![GitHub stars](https://img.shields.io/github/stars/tekinaltun2025/BorsaRobot?style=social)](https://github.com/tekinaltun2025/BorsaRobot/stargazers)
+
